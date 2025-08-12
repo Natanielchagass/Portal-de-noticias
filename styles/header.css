@@ -12,7 +12,7 @@
     margin-inline: auto;
   }
 
-  div::nth-child(3){
+  div:nth-child(3){
     justify-self: end; 
   
   }
@@ -22,5 +22,6 @@
   padding-block: 14px;
   border: solid 1px var(--stroke-colo);
   border-inline: none ;
+  justify-content: space-between;
 
 }
